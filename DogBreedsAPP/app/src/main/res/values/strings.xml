@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Assessment2</string>
+    <string name="image_description">Dog image</string>
+    <string name="star_icon">Favorite icon</string>
+</resources>

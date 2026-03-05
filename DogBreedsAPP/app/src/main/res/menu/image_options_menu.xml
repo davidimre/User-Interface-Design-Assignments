@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- image_options_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/add_to_favorites"
+        android:title="Add to favorites"
+        android:icon="@drawable/ic_star"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/remove_from_favorites"
+        android:title="Remove from favorites"
+        android:icon="@drawable/ic_star_border"
+        app:showAsAction="ifRoom"/>
+</menu>
